@@ -1,0 +1,26 @@
+*{
+  font-size: 18px;
+}
+body{
+  margin-left: 20%;
+  margin-right: 20%;
+}
+.front{
+  margin-left: 35%;
+}
+.total{
+  color: white;
+}
+.poundsdiv{
+  background-color: rgb(17, 17, 224);
+  padding-left: 30px;
+  
+}
+.ouncesdiv{
+  background-color: green;
+  padding-left: 30px;
+}
+.gramdiv{
+  background-color: rgb(244, 25, 25);
+  padding-left: 30px;
+}
